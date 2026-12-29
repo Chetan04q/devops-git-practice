@@ -11,3 +11,4 @@ Weekly internship task on Git and GitHub.
 
 ## Author
 Chetan
+Practised branching, merging and rebase.
